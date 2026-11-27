@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="aegnt-unltd — The Sovereign Strategist - Self-evolving cognitive hypervisor" width="100%" />
+</p>
+
 # NexusAgent
 
 **Open-Source Multi-Agent Zero Platform** - Run multiple autonomous AI agents locally and in the cloud.
